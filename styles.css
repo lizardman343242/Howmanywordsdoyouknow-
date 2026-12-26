@@ -1,0 +1,169 @@
+.title {
+    padding-top: 40px;
+    text-align: center;
+}
+body {
+    background-color: rgb(255, 228, 202);
+    /* text-align: center; */
+}
+body.danger::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 999;
+    box-shadow: inset 0 0 100px 20px rgba(255, 30, 80, 0.4);
+    animation: pulse 1.5s infinite alternate;
+
+}
+@keyframes pulse {
+    from {
+        opacity: 0.3;
+    }
+    to {
+        opacity: 1;
+    }}
+
+#Wordinput {
+    margin-top: 30%;
+    width: 15%;
+    height: 7%;
+    position: fixed;
+    /* /* position: absolute; */
+    display: inline-block;
+}
+.wiggle {
+    animation: wigglean 0.5s normal;
+}
+@keyframes wigglean {
+    0% { transform: rotate(0deg);}
+    25% { transform: rotate(5deg);}
+    50% { transform: rotate(-5deg);}
+    75% { transform: rotate(5deg);}
+    100% { transform: rotate(0deg);}
+}
+#inputdiv {
+    display: grid;
+    place-items: center;
+    /* position: fixed; */
+    
+}
+#worddiv {
+    width: 100%;
+    display: grid;
+    place-items: center;
+    
+    justify-content: center;
+}
+#wordspill {
+    white-space: pre-line;
+    width: 40%;
+    height: 100px;
+    align-self: center;
+    overflow-wrap: normal;
+    align-items: center;
+    text-align: center;
+}
+#counterdiv {
+    
+    margin-left: 40%;
+    width: 20%;
+    background-color: #aaaaaa;
+    position: relative;
+    height: 30px;
+    align-items: center;
+    border-radius: 10px;
+}
+#counter {
+    padding-left: 20%;
+    /* align-self: safe; */
+
+}
+
+
+#wordDivcom {
+    /* width: 100%;  */
+    color: #7f7f7f;
+    /* background-color: red; */
+    animation: com 5s ease-out forwards;
+}
+@keyframes com {
+    from {
+        color: #7f7f7f;
+        opacity: 1;
+    }
+    to {
+        color: #aaaaaa;
+        opacity: 0;
+        display: none;
+    }
+}
+#wordDivrare {
+    color: #ff5f5f;
+    animation: rare 5s ease-out forwards;
+}
+@keyframes rare {
+    from {
+        color: #ff5f5f;
+        opacity: 1;
+    }
+    to {
+        color: #aaaaaa;
+        opacity: 0;
+        display: none;
+    }
+}
+#wordDivgolden {
+    color: #ff6600;
+    animation: golden 5s ease-out forwards;
+    font-style: oblique;
+}
+@keyframes golden {
+    from {
+        color: #ff8000;
+        opacity: 1;
+    }
+    to {
+        color: #aca9a5;
+        opacity: 0;
+        display: none;
+    }
+}
+#timer {
+    margin-top: 30%;
+    margin-right: 20%;
+    position: fixed;
+}
+#Results {
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    background-color: #ac9c3f;
+    background: radial-gradient(circle, #ffd700, #ff5f5f);
+    inset: 0;
+    position: fixed;
+
+}
+#Resultstxt {
+    padding-top: 20%;
+    padding-left: 35%;
+        overflow-x: scroll;
+    overflow-wrap: normal;
+        max-width: 25%;
+
+
+}
+#Blurbdiv {
+    padding-left: 10%;
+    color: #ff7300;
+    width: 20%;
+    overflow-x: scroll;
+    overflow-wrap: normal;
+}
