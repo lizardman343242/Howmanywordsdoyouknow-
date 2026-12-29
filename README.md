@@ -6,3 +6,7 @@ The game is playable at: https://lizardman343242.github.io/Howmanywordsdoyouknow
 this project is a website only based and no download or installation is needed
 # instructions
 to play access the playable link and enter your first word in the input box and just dont stop. until you loose to reset reload the page
+
+
+# AI use
+the only use was for a once over scan of the words text file to validate that the words are actual words
